@@ -1,0 +1,50 @@
+.back-btn { margin-bottom: 24px; }
+
+.event-detail-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start;
+}
+
+.event-detail-media { }
+.event-main-img {
+  border-radius: var(--radius-xl); overflow: hidden;
+  aspect-ratio: 4/3; background: var(--surface-3);
+}
+.event-main-img img { width: 100%; height: 100%; object-fit: cover; }
+.event-thumbnails { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
+.event-thumb {
+  width: 72px; height: 60px; border-radius: var(--radius-md);
+  overflow: hidden; border: 2px solid transparent; cursor: pointer;
+  padding: 0; background: none; transition: border-color var(--transition);
+}
+.event-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.event-thumb.active { border-color: var(--accent); }
+.event-no-media {
+  aspect-ratio: 4/3; border-radius: var(--radius-xl);
+  background: var(--surface-3); display: flex; align-items: center; justify-content: center;
+  font-size: 6rem; opacity: 0.3;
+}
+
+.event-detail-badges { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+.event-detail-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  color: var(--primary-dark); margin-bottom: 24px; line-height: 1.2;
+}
+.event-detail-meta-grid { display: flex; flex-direction: column; gap: 14px; margin-bottom: 8px; }
+.event-meta-item {
+  display: flex; align-items: flex-start; gap: 14px;
+  font-size: 0.875rem;
+}
+.event-meta-item span { font-size: 1.3rem; flex-shrink: 0; }
+.event-meta-item strong { display: block; color: var(--text-secondary); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 2px; }
+.event-meta-item p { color: var(--text-primary); font-weight: 500; margin: 0; }
+
+.event-detail-desc h3, .event-detail-platforms h3 {
+  font-size: 0.8rem; font-weight: 700; color: var(--text-secondary);
+  text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 10px;
+}
+.event-detail-desc p { color: var(--text-secondary); line-height: 1.8; }
+
+@media (max-width: 768px) {
+  .event-detail-grid { grid-template-columns: 1fr; gap: 28px; }
+}

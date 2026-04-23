@@ -1,0 +1,10 @@
+[2026-04-22 22:55:58] [INFO] [activity] [Admin User (ADM-001)] LOGIN -> None:None
+[2026-04-22 22:56:31] [INFO] [activity] [Test Volunteer (VOL-001)] LOGIN -> None:None
+[2026-04-22 22:56:35] [INFO] [activity] [Test Volunteer (VOL-001)] LOGIN -> None:None
+[2026-04-22 22:56:38] [INFO] [activity] [Admin (ADM-001)] LOGIN -> None:None
+[2026-04-22 22:56:42] [INFO] [activity] [Admin (ADM-001)] LOGIN -> None:None
+[2026-04-22 22:56:44] [INFO] [activity] [Admin (ADM-001)] VOLUNTEER_CREATED -> User:2
+[2026-04-22 22:56:52] [INFO] [activity] [Admin (ADM-001)] LOGIN -> None:None
+[2026-04-22 22:56:54] [INFO] [activity] [Vol (VOL-001)] LOGIN -> None:None
+[2026-04-22 22:56:55] [INFO] [activity] [Admin (ADM-001)] LOGIN -> None:None
+[2026-04-22 22:57:00] [INFO] [activity] [Admin (ADM-001)] EVENT_APPROVED -> Event:1

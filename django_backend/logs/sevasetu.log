@@ -1,0 +1,34 @@
+[2026-04-22 22:55:32] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2026-04-22 22:55:58] [INFO] [django.server] "POST /api/v1/auth/login/ HTTP/1.1" 200 831
+[2026-04-22 22:55:58] [INFO] [django.server] - Broken pipe from ('127.0.0.1', 18880)
+[2026-04-22 22:56:10] [INFO] [django.server] "GET /api/v1/events/public/ HTTP/1.1" 200 2437
+[2026-04-22 22:56:10] [INFO] [django.server] - Broken pipe from ('127.0.0.1', 18939)
+[2026-04-22 22:56:26] [INFO] [apps] Generated volunteer ID: VOL-001 for Test User
+[2026-04-22 22:56:27] [INFO] [apps] Generated volunteer ID: ADM-001 for Admin
+[2026-04-22 22:56:28] [INFO] [apps] Generated volunteer ID: VOL-001 for Test Volunteer
+[2026-04-22 22:56:32] [INFO] [apps] Generated volunteer ID: VOL-001 for Test Volunteer
+[2026-04-22 22:56:33] [WARNING] [django.request] Bad Request: /api/v1/auth/login/
+[2026-04-22 22:56:34] [INFO] [apps] Generated volunteer ID: VOL-001 for Test Volunteer
+[2026-04-22 22:56:36] [INFO] [apps] Generated volunteer ID: VOL-001 for Test Volunteer
+[2026-04-22 22:56:36] [WARNING] [django.request] Unauthorized: /api/v1/auth/me/
+[2026-04-22 22:56:37] [INFO] [apps] Generated volunteer ID: ADM-001 for Admin
+[2026-04-22 22:56:40] [INFO] [apps] Generated volunteer ID: ADM-001 for Admin
+[2026-04-22 22:56:44] [INFO] [apps] Generated volunteer ID: VOL-001 for New Vol
+[2026-04-22 22:56:46] [INFO] [apps] Generated volunteer ID: VOL-001 for Vol
+[2026-04-22 22:56:47] [INFO] [apps] Generated volunteer ID: VOL-001 for Vol
+[2026-04-22 22:56:49] [INFO] [apps] Generated volunteer ID: ADM-001 for Admin
+[2026-04-22 22:56:50] [INFO] [apps] Generated volunteer ID: VOL-001 for Vol
+[2026-04-22 22:56:51] [INFO] [apps] Generated volunteer ID: ADM-001 for Admin
+[2026-04-22 22:56:52] [INFO] [apps] Generated volunteer ID: VOL-001 for Vol
+[2026-04-22 22:56:53] [INFO] [apps] Generated volunteer ID: ADM-001 for Admin
+[2026-04-22 22:56:53] [INFO] [apps] Generated volunteer ID: VOL-001 for Vol
+[2026-04-22 22:56:54] [WARNING] [django.request] Forbidden: /api/v1/events/
+[2026-04-22 22:56:54] [INFO] [apps] Generated volunteer ID: ADM-001 for Admin
+[2026-04-22 22:56:55] [INFO] [apps] Generated volunteer ID: VOL-001 for Vol
+[2026-04-22 22:57:00] [WARNING] [apps] Celery not available, skipping async email notification
+[2026-04-22 22:57:00] [INFO] [apps] Event 1 approved by Admin
+[2026-04-22 23:08:19] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2026-04-22 23:14:05] [WARNING] [django.request] Not Found: /
+[2026-04-22 23:14:05] [WARNING] [django.server] "GET / HTTP/1.1" 404 2800
+[2026-04-22 23:14:05] [WARNING] [django.request] Not Found: /favicon.ico
+[2026-04-22 23:14:05] [WARNING] [django.server] "GET /favicon.ico HTTP/1.1" 404 2851
